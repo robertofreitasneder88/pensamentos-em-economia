@@ -36,20 +36,48 @@ title: "Introdução à Economia - IFB"
 
 ## Unidade 7 - Sistema monetário e inflação
 
+[**Aula 8 - Moeda e Inflacao**](aulas/aulas_8/Aula_08.html){target="_blank"}
+
 ## Unidade 8 - Macroeconomia aberta e Conceitos de Comércio Internacional
+
+[**Aula 9 - Câmbio, poder de compra, comércio e integração regional**](aulas/aulas_9/Aula_09.html){target="_blank"}
 
 ### Listas de Revisão
 
 [**Lista de Exercícios 1 - Introdução e pensamento econômico**](aulas/outros_arquivos/Lista_Exercicios_1_IFB.pdf){target="_blank"}
 
+[**Gabarito: Lista de Exercícios 1 - Introdução e pensamento econômico**](aulas/outros_arquivos/Lista_Exercicios_1_IFB_Gabarito_Comentado.pdf){target="_blank"}
+
 [**Lista de Exercícios 2 - Oferta, demanda e elasticidade**](aulas/outros_arquivos/Lista_Exercicios_2_IFB.pdf){target="_blank"}
+
+[**Gabarito: Lista de Exercícios 2 - Introdução e pensamento econômico**](aulas/outros_arquivos/Lista_Exercicios_2_IFB_Gabarito_Comentado.pdf){target="_blank"}
 
 [**Lista de Exercícios 3 - Políticas governamentais e eficiência**](aulas/outros_arquivos/Lista_Exercicios_3_IFB.pdf){target="_blank"}
 
+[**Gabarito: Lista de Exercícios 3 - Introdução e pensamento econômico**](aulas/outros_arquivos/Lista_Exercicios_3_IFB_Gabarito_Comentado.pdf){target="_blank"}
+
 [**Lista de Exercícios 4 - Custos, firma competitiva e estruturas de mercado**](aulas/outros_arquivos/Lista_Exercicios_4_IFB.pdf){target="_blank"}
+
+[**Gabarito: Lista de Exercícios 4 - Introdução e pensamento econômico**](aulas/outros_arquivos/Lista_Exercicios_4_IFB_Gabarito_Comentado.pdf){target="_blank"}
 
 [**Lista de Exercícios 5 - Externalidades, bens públicos e recursos comuns**](aulas/outros_arquivos/Lista_Exercicios_5_IFB.pdf){target="_blank"}
 
+[**Gabarito: Lista de Exercícios 5 - Introdução e pensamento econômico**](aulas/outros_arquivos/Lista_Exercicios_5_IFB_Gabarito_Comentado.pdf){target="_blank"}
+
 [**Lista de Exercícios 6 - PIB, preços, poupança e crescimento**](aulas/outros_arquivos/Lista_Exercicios_6_IFB.pdf){target="_blank"}
 
-[**Lista de Exercícios 7 - Desigualdade, fatores, salários e desemprego**](aulas/outros_arquivos/Lista_Exercicios_7_IFB.pdf){target="_blank"}
+[**Gabarito: Lista de Exercícios 6 - Introdução e pensamento econômico**](aulas/outros_arquivos/Lista_Exercicios_6_IFB_Gabarito_Comentado.pdf){target="_blank"}
+
+[**Lista de Exercícios 7 - Moeda e Inflacao**](aulas/outros_arquivos/Lista_Exercicios_7_IFB.pdf){target="_blank"}
+
+[**Gabarito: Lista de Exercícios 7 - Introdução e pensamento econômico**](aulas/outros_arquivos/Lista_Exercicios_7_IFB_Gabarito_Comentado.pdf){target="_blank"}
+
+[**Lista de Exercícios 8 - Desigualdade, fatores, salários e desemprego**](aulas/outros_arquivos/Lista_Exercicios_7_IFB.pdf){target="_blank"}
+
+[**Gabarito: Lista de Exercícios 8 - Introdução e pensamento econômico**](aulas/outros_arquivos/Lista_Exercicios_8_IFB_Gabarito_Comentado.pdf){target="_blank"}
+
+[**Lista de Exercícios 9 - Câmbio, poder de compra, comércio e integração regional**](aulas/outros_arquivos/Lista_Exercicios_7_IFB.pdf){target="_blank"}
+
+[**Gabarito: Lista de Exercícios 9 - Introdução e pensamento econômico**](aulas/outros_arquivos/Lista_Exercicios_9_IFB_Gabarito_Comentado.pdf){target="_blank"}
+
+
