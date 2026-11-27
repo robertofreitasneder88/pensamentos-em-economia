@@ -88,6 +88,8 @@ title: "Introdução à Economia - UnB"
 
 [**Aula 27 - Macroeconomia aberta: conceitos básicos**](aulas/aulas_27/Aula%2027.html){target="_blank"}
 
+[▶ Assistir ao vídeo](https://youtu.be/_GKUhvb6rcI){target="_blank"}
+
 ## Listas e Revisão
 
 [**Aula de Revisão - 1ª Prova**](aulas/aulas_revisao_1/Aula_Revisao.html){target="_blank"}
