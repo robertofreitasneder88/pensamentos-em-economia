@@ -1,0 +1,99 @@
+
+:root{--verde:#238b57;--verde-escuro:#12613a;--verde-claro:#eef8f2;--azul:#102f55;--borda:#76aa8a}
+.reveal{font-family:Arial,Helvetica,sans-serif;color:#222}.reveal .slides{text-align:left}
+.reveal .slides section{box-sizing:border-box; padding:23px 38px 12px;}
+.reveal h2{font-size:34px;color:var(--azul);font-weight:700;border-bottom:2px solid var(--verde);padding-bottom:9px;margin:8px 0 22px}
+.reveal h1{color:var(--azul);font-size:58px;font-weight:750;margin:27px 0}.reveal p{line-height:1.3}
+.reveal .capa{background:linear-gradient(135deg,#f5faf7,#ffffff)}.reveal .capa-tag{font-size:20px;letter-spacing:1px;color:var(--verde-escuro);font-weight:700;margin-top:85px}.reveal .capa-sub{font-size:28px;color:#555;max-width:850px}.reveal .abrir-menu{display:inline-block;margin-top:22px;background:var(--verde);color:white;padding:15px 25px;border-radius:10px;text-decoration:none;font-size:23px}
+.reveal .tipo-slide{font-size:15px;color:var(--verde-escuro);font-weight:750;letter-spacing:1.3px;margin-bottom:12px;text-transform:uppercase}
+.reveal .menu-revisao h2{font-size:32px;margin:0 0 13px}.reveal .menu-intro{font-size:24px;color:#5a5a5a}
+.reveal .escolha-blocos{display:grid;grid-template-columns:repeat(2,1fr);gap:30px;margin-top:55px}
+.reveal .bloco-escolha{color:#333;text-decoration:none;display:block;min-height:330px;padding:24px 30px;border:2px solid var(--borda);border-radius:18px;box-shadow:0 5px 16px #00000010;background:white;transition:.2s}
+.reveal .bloco-escolha:hover{border-color:var(--verde);transform:translateY(-5px);box-shadow:0 10px 22px #0000001b}
+.reveal .bloco-escolha .bloco-icone{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;font-weight:800;color:white;background:var(--verde);font-size:28px}
+.reveal .bloco-escolha h3{color:var(--azul);font-size:32px;margin:12px 0}.reveal .bloco-escolha p{font-size:22px;line-height:1.4;min-height:95px}.reveal .bloco-escolha span{font-size:16px;font-weight:700;color:var(--verde-escuro)}
+.reveal .menu-principios{display:grid;gap:15px;max-width:100%;margin-top:15px}
+.reveal .menu-objetiva{grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(2,212px)}
+.reveal .menu-discursiva{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:270px;max-width:1050px;margin:70px auto 10px;gap:24px}
+.reveal .menu-card{position:relative;display:flex;flex-direction:column;align-items:center;padding:12px 10px;background:white;border:1.5px solid var(--borda);border-radius:14px;box-shadow:0 3px 8px #00000014;transition:transform .18s,box-shadow .18s;min-width:0;overflow:hidden}
+.reveal .menu-card:hover{transform:translateY(-5px);box-shadow:0 9px 22px #00000024;border-color:var(--verde)}
+.reveal .menu-numero{display:grid;place-items:center;width:37px;height:37px;flex:0 0 37px;color:#fff;background:var(--verde);border-radius:50%;font-size:16px;font-weight:bold;margin-bottom:9px}
+.reveal .menu-card .icone-menu{width:62px;height:62px;max-width:62px;max-height:62px;object-fit:contain;margin:0 auto 9px;border:0;box-shadow:none;background:none}
+.reveal .menu-titulo{font-size:16px;font-weight:750;text-align:center;color:var(--azul);line-height:1.15;min-height:38px;margin-bottom:4px}
+.reveal .menu-descricao{font-size:12px;color:#555;text-align:center;line-height:1.25;margin:auto 0 1px}
+.reveal .menu-discursiva .menu-titulo{font-size:24px}.reveal .menu-discursiva .menu-descricao{font-size:17px}.reveal .menu-discursiva .icone-menu{width:80px;height:80px;max-width:80px;max-height:80px}
+.reveal .card-link{position:absolute;inset:0;z-index:3;cursor:pointer}
+.reveal .card-link:focus-visible{outline:5px solid var(--verde);outline-offset:-5px;border-radius:14px}
+.reveal .menu-bottom{display:flex;justify-content:space-between;margin-top:20px;font-size:17px}.reveal .menu-bottom a{color:var(--verde-escuro)}
+.reveal .slide-nav{position:absolute;right:15px;bottom:12px;display:flex;justify-content:flex-end;gap:8px;z-index:20}
+.reveal .navpill{font-size:15px!important;text-decoration:none!important;padding:8px 12px;border-radius:8px;background:#eef8f2;color:var(--verde-escuro)!important;border:1px solid var(--borda)}
+.reveal .navpill:hover{background:#d5f0e1}.reveal .nav-next{background:var(--verde);color:white!important}
+.reveal .conceitos .conceito-lista{display:grid;gap:12px;margin-top:19px}
+.reveal .conceitos .conceito-item{font-size:25px;display:flex;align-items:flex-start;gap:11px;background:#f6f8f9;border-left:5px solid var(--verde);padding:12px 15px;border-radius:6px;line-height:1.24}
+.reveal .conceitos .ponto{width:10px;height:10px;border-radius:50%;background:var(--verde);flex:0 0 10px;margin-top:9px}
+.reveal .questoes{font-size:25px}.reveal .enunciado{font-size:26px;background:#f5f7f8;border-left:5px solid var(--verde);padding:13px 19px;margin-bottom:12px}
+.reveal .questoes .alternativa{font-size:24px;margin:9px 0;display:flex;align-items:center;gap:15px;padding:10px 14px;background:#f6f8f9;border-radius:7px}
+.reveal .alternativa .letra{display:grid;place-items:center;flex:0 0 32px;height:32px;background:var(--verde);color:white;border-radius:50%;font-size:17px;font-weight:700}
+.reveal .afirmacoes{font-size:24px;line-height:1.3}.reveal .afirmacoes p{margin:12px 0}
+.reveal .correcao .respostas{display:grid;gap:11px}.reveal .resposta-item{font-size:23px;line-height:1.3;background:#f3f8f5;padding:10px 14px;border-left:5px solid var(--verde)}
+.reveal .answer-letter{display:inline-block;background:var(--verde);color:white;font-weight:800;font-size:42px;padding:15px 30px;border-radius:13px;margin:38px 0 22px}
+.reveal .answer-explain{font-size:29px;line-height:1.46;padding:20px 24px;background:#eef8f2;border-left:6px solid var(--verde);border-radius:8px}
+.reveal table{border-collapse:collapse;width:96%;font-size:23px;margin:20px 0}.reveal table th,.reveal table td{padding:10px 14px;border-bottom:1px solid var(--borda)}.reveal table th{background:#eef8f2}
+.reveal .ilustracao-revisao{max-width:68%;max-height:230px;object-fit:contain;display:block;margin:12px auto}.reveal .fluxo-layout{display:flex;justify-content:space-between;align-items:center;gap:20px}.reveal .agente{border:2px solid var(--verde);padding:25px;font-weight:700}.reveal .fluxo-centro{font-size:19px;line-height:1.8}.reveal .legenda{font-size:20px}.reveal .rodape{position:absolute;bottom:18px;left:38px;color:#888;font-size:12px}
+.reveal .progress{color:var(--verde)}.reveal .controls{color:var(--verde)}.reveal .slide-number{background:transparent;color:var(--azul);font-size:14px}
+
+/* Diagrama clássico do fluxo circular, com setas externas e legenda de cores */
+.reveal .ilustracao-revisao.fluxo-diagrama { width: 94%; max-width: 1050px; max-height: 435px; margin: 8px auto 0; display: block; }
+.reveal #d-13-teoria-2 .legenda { font-size: 17px; line-height: 1.25; margin: 7px 0 0; }
+
+/* Questão 15: vídeo teaser e texto longo */
+.reveal .teaser-15 video {display:block; width:82%; max-width:980px; max-height:490px; margin:12px auto; background:#101820; border-radius:10px;}
+.reveal #d-15-questao .enunciado {font-size:21px;line-height:1.25;padding:10px 16px;margin-bottom:8px;}
+.reveal #d-15-questao .enunciado p {margin:7px 0;}
+.reveal #d-15-questao .afirmacoes {font-size:21px;line-height:1.3;}
+.reveal #d-15-questao .afirmacoes p {margin:9px 0;}
+.reveal #d-15-resposta .resposta-item {font-size:21px;line-height:1.25;}
+
+
+/* PADRONIZAÇÃO GLOBAL DA ÁREA ÚTIL DE TODOS OS SLIDES */
+.reveal .slides > section {
+  box-sizing: border-box !important;
+  padding: 19px 38px 92px !important;
+}
+.reveal .slides > section .slide-content-fit {
+  width: 100%;
+  transform-origin: left top;
+  box-sizing: border-box;
+}
+.reveal .slides > section .slide-nav {
+  position: absolute !important;
+  bottom: 13px !important;
+  right: 18px !important;
+  left: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 7px !important;
+  z-index: 25 !important;
+  flex-wrap: nowrap !important;
+}
+.reveal .slides > section .navpill {
+  white-space: nowrap !important;
+  font-size: 13px !important;
+  padding: 7px 10px !important;
+}
+.reveal .slides > section .rodape {
+  position: absolute !important;
+  bottom: 22px !important;
+  left: 38px !important;
+  right: auto !important;
+  max-width: 35% !important;
+  font-size: 9px !important;
+  line-height: 1.1 !important;
+  z-index: 2 !important;
+}
+.reveal .slides > section .slide-content-fit > :last-child { margin-bottom: 0 !important; }
+/* Menus usam a mesma margem de segurança na base. */
+.reveal .slides > section .menu-bottom { margin-top: 12px; }
+@media print {
+ .reveal .slides > section { padding-bottom: 92px !important; }
+}

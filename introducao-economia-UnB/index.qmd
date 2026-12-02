@@ -116,6 +116,6 @@ title: "Introdução à Economia - UnB"
 
 [**Controle Substituto - Gabarito Comentado**](aulas/controles/Gabarito_Comentado_Lista_substitutiva.docx){target="_blank"}
 
-\[**5º Controle**\]
+[**5º Controle**](aulas/controles/Lista%205.docx){target="_blank"}
 
-\[**5º Controle - Gabarito Comentado**\]
+[**5º Controle - Gabarito Comentado**](aulas/controles/Gabarito_Comentado_Lista_5.docx){target="_blank"}

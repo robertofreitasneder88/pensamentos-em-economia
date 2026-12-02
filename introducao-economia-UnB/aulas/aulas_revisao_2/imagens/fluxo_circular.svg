@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="540" viewBox="0 0 1100 540" role="img" aria-labelledby="title desc">
+<title id="title">Fluxo circular da renda: fluxos reais e monetários</title>
+<desc id="desc">Famílias à esquerda e empresas à direita. As setas passam externamente, acima e abaixo dos agentes. Azul escuro identifica o fluxo real; verde identifica o fluxo monetário.</desc>
+<rect width="1100" height="540" fill="#fff"/>
+<defs>
+<marker id="real-arrow" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#102f55"/></marker>
+<marker id="money-arrow" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#238b57"/></marker>
+</defs>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="90" y="239" width="245" height="95" rx="14" fill="#eef8f2" stroke="#76aa8a" stroke-width="2.5"/>
+<rect x="765" y="239" width="245" height="95" rx="14" fill="#eef8f2" stroke="#76aa8a" stroke-width="2.5"/>
+<text x="212" y="295" font-size="29" text-anchor="middle" fill="#102f55" font-weight="bold">FAMÍLIAS</text>
+<text x="887" y="295" font-size="29" text-anchor="middle" fill="#102f55" font-weight="bold">EMPRESAS</text>
+<!-- Setas inteiramente acima das caixas, sem atravessar os agentes -->
+<path d="M212 231 V110 H887 V231" fill="none" stroke="#102f55" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#real-arrow)"/>
+<path d="M887 224 V181 H212 V224" fill="none" stroke="#238b57" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#money-arrow)"/>
+<!-- Setas inteiramente abaixo das caixas -->
+<path d="M212 341 V412 H887 V341" fill="none" stroke="#238b57" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#money-arrow)"/>
+<path d="M887 341 V485 H212 V341" fill="none" stroke="#102f55" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#real-arrow)"/>
+<rect x="354" y="87" width="392" height="36" rx="7" fill="#fff"/>
+<text x="550" y="110" fill="#102f55" font-size="20" font-weight="bold" text-anchor="middle">Fatores de produção (fluxo real)</text>
+<rect x="351" y="160" width="398" height="35" rx="7" fill="#fff"/>
+<text x="550" y="184" fill="#238b57" font-size="19" font-weight="bold" text-anchor="middle">Remuneração dos fatores (monetário)</text>
+<rect x="362" y="397" width="376" height="35" rx="7" fill="#fff"/>
+<text x="550" y="420" fill="#238b57" font-size="20" font-weight="bold" text-anchor="middle">Despesas de consumo (monetário)</text>
+<rect x="364" y="470" width="372" height="34" rx="7" fill="#fff"/>
+<text x="550" y="492" fill="#102f55" font-size="20" font-weight="bold" text-anchor="middle">Bens e serviços (fluxo real)</text>
+<circle cx="382" cy="39" r="8" fill="#102f55"/><text x="397" y="46" fill="#102f55" font-size="19">Fluxo real: fatores, bens e serviços</text>
+<circle cx="737" cy="39" r="8" fill="#238b57"/><text x="752" y="46" fill="#238b57" font-size="19">Fluxo monetário: pagamentos</text>
+</g>
+</svg>
