@@ -174,9 +174,9 @@ resources:
   </section>
 
   <section class="inicio-curso" aria-labelledby="titulo-artigos">
-    <h2 id="titulo-artigos">Artigos</h2>
-    <p>Textos de minha autoria e uma seleção de leituras que considero interessante.</p>
-    <a class="curso-link" href="artigos/index.html">Explorar artigos <span aria-hidden="true">&rarr;</span></a>
-  </section>
+  <h2 id="titulo-artigos">Artigos, Artigos Seminais e Material Didático</h2>
+  <p>Textos de minha autoria e uma seleção de leituras que considero interessante.</p>
+  <a class="curso-link" href="artigos/index.html">Explorar artigos <span aria-hidden="true">&rarr;</span></a>
+</section>
 </div>
 ```
