@@ -56,16 +56,16 @@
 
 
 /* PADRONIZAÇÃO GLOBAL DA ÁREA ÚTIL DE TODOS OS SLIDES */
-.reveal .slides > section {
+.reveal :is(.slides, .pdf-page) > section {
   box-sizing: border-box !important;
   padding: 19px 38px 92px !important;
 }
-.reveal .slides > section .slide-content-fit {
+.reveal :is(.slides, .pdf-page) > section .slide-content-fit {
   width: 100%;
   transform-origin: left top;
   box-sizing: border-box;
 }
-.reveal .slides > section .slide-nav {
+.reveal :is(.slides, .pdf-page) > section .slide-nav {
   position: absolute !important;
   bottom: 13px !important;
   right: 18px !important;
@@ -76,12 +76,12 @@
   z-index: 25 !important;
   flex-wrap: nowrap !important;
 }
-.reveal .slides > section .navpill {
+.reveal :is(.slides, .pdf-page) > section .navpill {
   white-space: nowrap !important;
   font-size: 13px !important;
   padding: 7px 10px !important;
 }
-.reveal .slides > section .rodape {
+.reveal :is(.slides, .pdf-page) > section .rodape {
   position: absolute !important;
   bottom: 22px !important;
   left: 38px !important;
@@ -91,9 +91,42 @@
   line-height: 1.1 !important;
   z-index: 2 !important;
 }
-.reveal .slides > section .slide-content-fit > :last-child { margin-bottom: 0 !important; }
+.reveal :is(.slides, .pdf-page) > section .slide-content-fit > :last-child { margin-bottom: 0 !important; }
 /* Menus usam a mesma margem de segurança na base. */
-.reveal .slides > section .menu-bottom { margin-top: 12px; }
+.reveal :is(.slides, .pdf-page) > section .menu-bottom { margin-top: 12px; }
 @media print {
- .reveal .slides > section { padding-bottom: 92px !important; }
+ .reveal :is(.slides, .pdf-page) > section { padding-bottom: 92px !important; }
+}
+
+/* Na exportação, o Reveal coloca cada slide dentro de uma página própria. */
+html.reveal-print .reveal .pdf-page > section {
+  height: var(--slide-height, 720px);
+}
+.reveal .slide-menu-button .acesso-tools {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  color: var(--verde-escuro);
+  background: white;
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  font: 30px/1 Arial, sans-serif;
+  text-decoration: none;
+}
+.reveal .slide-menu-button .acesso-tools:focus-visible {
+  outline: 2px solid var(--verde-escuro);
+}
+html.reveal-print .reveal .slide-menu-button,
+html.reveal-print .slide-menu-wrapper {
+  display: none !important;
+}
+/* A altura do slide reserva o rodapé também no HTML aberto diretamente. */
+.reveal .slides > section {
+  height: 100%;
+}
+@media screen and (min-aspect-ratio: 5/3) {
+  .reveal:has(> .controls[data-controls-layout="bottom-right"]) .slides > section .slide-nav {
+    right: max(18px, calc(110px / var(--slide-scale, 1))) !important;
+  }
 }

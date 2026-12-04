@@ -1,5 +1,5 @@
 ---
-title: "Artigos"
+title: "Artigos, Artigos Seminais e Material diático"
 description: "Artigos de Roberto de Freitas Neder, textos seminais e materiais didáticos selecionados."
 lang: pt-BR
 toc: true
@@ -126,3 +126,51 @@ Breve apresentação do conteúdo, do nível de aprofundamento e do uso recomend
 [Baixar PDF](arquivos/nome-do-material.pdf){.btn .btn-outline-secondary .btn-sm download="nome-do-material.pdf"}
 -->
 ```
+
+### Macroeconomics: Imperfections, Institutions, and Policies (Macroeconomia Intermediária e Avançada)
+
+**Autoria:** Wendy Carlin e David Soskice. **Edição:** 1ª edição, Oxford University Press, 2006.
+
+Referência de macroeconomia em nível intermediário. A partir de um modelo de três equações (curva IS, curva de Phillips e regra de política monetária), o livro explica como choques econômicos e decisões do banco central afetam a produção, a inflação e o desemprego. Examina o papel das instituições e das imperfeições nos mercados de bens, de trabalho e de crédito. Aborda também política fiscal, economia aberta e crescimento econômico, com aplicações à Europa, aos Estados Unidos e ao Japão.
+
+[Acessar PDF](https://unbbr-my.sharepoint.com/:b:/g/personal/roberto_neder_unb_br/IQC5Hqpus7tmRqBIYrQWp9KVAW3OiCcSv3kEbxQ7GPhj_9s?e=uNQlcS){.btn .btn-outline-primary .btn-sm target="_blank" rel="noopener noreferrer"}
+
+### Macroeconomics: Institutions, Instability, and the Financial System (Macroeconomia Intermediária e Avançada)
+
+**Autoria:** Wendy Carlin e David Soskice. **Edição:** Oxford University Press, 2015.
+
+Referência de macroeconomia em nível intermediário que integra bancos e mercados de crédito ao modelo de três equações para explicar flutuações do produto, do emprego e da inflação. Examina como a expansão do crédito e a valorização dos imóveis podem alimentar bolhas e como a retração dos empréstimos pode aprofundar recessões. Aplica essa análise à crise financeira global de 2008 e à crise da zona do euro, discutindo as respostas de política monetária, política fiscal e regulação macroprudencial.
+
+[Acessar PDF](https://unbbr-my.sharepoint.com/:b:/g/personal/roberto_neder_unb_br/IQC8j2GJvymJRYfVML8MRWvZATNsiORCUo1VI77gRxdeiEU?e=ConEyn){.btn .btn-outline-primary .btn-sm target="_blank" rel="noopener noreferrer"}
+
+### Manual de macroeconomia da USP: nível básico e nível intermediário
+
+**Organização:** Luiz Martins Lopes e Marco Antonio Sandoval de Vasconcellos. **Edição:** 3ª edição, Atlas, 2008 (7ª reimpressão, 2014).
+
+Elaborado por professores da FEA-USP, o manual parte da contabilidade nacional, do balanço de pagamentos e do sistema monetário para explicar como se determinam a renda e o emprego. Apresenta os modelos clássico e keynesiano e utiliza o modelo IS-LM para relacionar os mercados de bens e de moeda. Na parte intermediária, examina a formação de expectativas, as relações entre moeda, dívida pública e inflação e os determinantes do crescimento de longo prazo.
+
+[Acessar PDF](https://unbbr-my.sharepoint.com/:b:/g/personal/roberto_neder_unb_br/IQA4yKSNHmVXRq_kUWhRcR4uAYzWjUShOAv3UH2LJUj42lA?e=qVhIdx){.btn .btn-outline-primary .btn-sm target="_blank" rel="noopener noreferrer"}
+
+### Macroeconomics 9ed (nível básico e intermediário)
+
+**Autoria:** N. Gregory Mankiw. **Edição:** 9ª edição, Worth Publishers, 2016.
+
+Manual de macroeconomia em nível intermediário. Parte da mensuração do PIB, da inflação e do desemprego e apresenta o modelo de Solow para explicar como a acumulação de capital e o progresso tecnológico influenciam o crescimento de longo prazo. Para analisar as flutuações de curto prazo, utiliza os modelos IS-LM e Mundell-Fleming e examina como o regime cambial afeta os resultados das políticas monetária e fiscal. Estudos de caso relacionam os modelos aos debates sobre estabilização econômica, dívida pública e crises financeiras.
+
+[Acessar PDF](https://unbbr-my.sharepoint.com/:b:/g/personal/roberto_neder_unb_br/IQDG2TIiTiGQSo8UvLzKUYxgAco4ngxDjjG3Nm6sHprq8rA?e=pdJkHH){.btn .btn-outline-primary .btn-sm target="_blank" rel="noopener noreferrer"}
+
+### Macroeconomia 8ed - Trad. (nível básico e intermediário)
+
+**Autoria:** N. Gregory Mankiw. **Edição:** 8ª edição, LTC, 2015. **Tradução:** Ana Beatriz Rodrigues.
+
+Manual de macroeconomia em nível intermediário. Parte da mensuração do PIB, da inflação e do desemprego e apresenta o modelo de Solow para explicar o papel da acumulação de capital e do progresso tecnológico no crescimento de longo prazo. Para estudar as flutuações de curto prazo, utiliza os modelos IS-LM e Mundell-Fleming e examina como os efeitos das políticas monetária e fiscal variam conforme o regime cambial. A exposição combina gráficos, estudos de caso e exercícios de aplicação.
+
+[Acessar PDF](https://unbbr-my.sharepoint.com/:b:/g/personal/roberto_neder_unb_br/IQDxVSt9_pBxRpe-5MB9bxNyAeeNGCprmUIpHEnu_X_1kiY?e=IJAjry){.btn .btn-outline-primary .btn-sm target="_blank" rel="noopener noreferrer"}
+
+### A nova contabilidade social: uma introdução à macroeconomia (nivel básico e intermediário)
+
+**Autoria:** Leda Maria Paulani e Márcio Bobik Braga. **Edição:** 3ª edição revista e atualizada, Saraiva, 2007.
+
+Manual de graduação que parte do fluxo circular da renda para explicar por que produto, renda e despesa são três formas de medir a atividade econômica. Apresenta as contas nacionais brasileiras, o balanço de pagamentos e o sistema monetário. Ao discutir os limites do PIB per capita como medida de desenvolvimento, os autores mostram como o índice de Gini e o Índice de Desenvolvimento Humano (IDH) ajudam a interpretar a distribuição da renda e as condições de vida.
+
+[Acessar PDF](https://unbbr-my.sharepoint.com/:b:/g/personal/roberto_neder_unb_br/IQAtcekSK2iOTJOaoik067SiAeWWYRFsD1CnbHkGXCutpUQ?e=HvILJv){.btn .btn-outline-primary .btn-sm target="_blank" rel="noopener noreferrer"}

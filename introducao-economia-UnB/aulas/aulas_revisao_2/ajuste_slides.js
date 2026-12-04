@@ -56,3 +56,45 @@
     });
   }
 })();
+
+/* A tecla M pertence ao roteiro da revisão. O menu Tools continua acessível pelo botão. */
+window.addEventListener('keydown', function (event) {
+  if (event.key.toLowerCase() !== 'm' || event.altKey || event.ctrlKey || event.metaKey) return;
+  if (event.target.closest('input, textarea, select, [contenteditable="true"]')) return;
+  var deck = window.Reveal;
+  if (!deck || !deck.isReady() || deck.isPrintView()) return;
+  var menu = deck.getPlugin('menu');
+  if (menu && menu.isOpen()) return;
+  var roteiro = document.getElementById('menu');
+  if (!roteiro) return;
+  event.preventDefault();
+  event.stopImmediatePropagation();
+  var destino = deck.getIndices(roteiro);
+  deck.slide(destino.h, destino.v);
+}, true);
+
+/* A engrenagem abre diretamente a aba Tools do menu nativo do Quarto. */
+(function () {
+  function ativarEngrenagem() {
+    var link = document.querySelector('.slide-menu-button a');
+    var icone = document.querySelector('.slide-menu-toolbar .fa-gear');
+    if (!link || !icone || link.classList.contains('acesso-tools')) return;
+    var abaTools = icone.closest('[data-panel]');
+    if (!abaTools) return;
+    link.classList.add('acesso-tools');
+    link.setAttribute('aria-label', 'Abrir Tools e exportar para PDF');
+    link.title = 'Tools';
+    link.textContent = '⚙︎';
+    link.addEventListener('click', function (event) {
+      event.preventDefault();
+      event.stopPropagation();
+      abaTools.click();
+    });
+  }
+  document.addEventListener('menu-ready', ativarEngrenagem);
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', ativarEngrenagem);
+  }
+  window.addEventListener('load', ativarEngrenagem);
+  ativarEngrenagem();
+})();
