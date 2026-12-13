@@ -6,6 +6,7 @@ toc: false
 lang: pt-BR
 resources:
   - pagina_inicial/roberto-neder.png
+  - HERD_UnB/index.html
 ---
 
 ```{=html}
@@ -178,5 +179,11 @@ resources:
   <p>Textos de minha autoria e uma seleção de leituras que considero interessante.</p>
   <a class="curso-link" href="artigos/index.html">Explorar artigos <span aria-hidden="true">&rarr;</span></a>
 </section>
+
+  <section class="inicio-curso" aria-labelledby="titulo-herd">
+    <h2 id="titulo-herd">Projeto MCTI</h2>
+    <p>Proposta metodológica para mensurar os dispêndios em pesquisa e desenvolvimento experimental nas instituições de ensino superior, com aplicação à UnB.</p>
+    <a class="curso-link" href="HERD_UnB/index.html">Acessar projeto HERD <span aria-hidden="true">&rarr;</span></a>
+  </section>
 </div>
 ```
